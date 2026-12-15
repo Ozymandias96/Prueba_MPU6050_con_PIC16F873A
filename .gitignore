@@ -1,0 +1,7 @@
+build/
+dist/
+*.d
+*.i
+*.o
+*.p1
+*.pre
